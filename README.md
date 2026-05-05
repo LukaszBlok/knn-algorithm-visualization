@@ -1,10 +1,3 @@
-# Klasyfikator KNN - K Najbliższych Sąsiadów
-
-Projekt zaliczeniowy z przedmiotu **Eksploracja Danych**
-Autor: Łukasz Błok (318094)
-
----
-
 ## Opis programu
 
 Interaktywna aplikacja graficzna implementująca algorytm **K-Nearest Neighbors (KNN)**. Program wczytuje dane uczące z pliku, wyświetla je na wykresie 2D i umożliwia klasyfikację nowych punktów poprzez kliknięcie na wykres.
